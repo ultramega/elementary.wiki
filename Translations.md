@@ -2,13 +2,13 @@
 
 Translating this app is simply a matter of creating some XML files and changing the values into your language. These files must be placed in a subdirectory of `res/` named `values-xx` where _xx_ is the language code.
 
-Github users can fork the repository, add their translated files, and then create a pull request. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com.
+Github users can fork the repository, add their translated files, and then create a pull request. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com. Be sure to include how you'd like to be credited in your pull request or email.
 
 ## Files
 
 Here's the English version of the resource files with all translatable items included.
 
-### strings.xml
+### res/values-en/strings.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
@@ -51,7 +51,7 @@ Here's the English version of the resource files with all translatable items inc
 </resources>
 ```
 
-### arrays.xml
+### res/values-en/arrays.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
@@ -89,7 +89,7 @@ Here's the English version of the resource files with all translatable items inc
 </resources>
 ```
 
-### elements.xml
+### res/values-en/elements.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
