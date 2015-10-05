@@ -25,6 +25,8 @@ Here's the English version of the resource files with all translatable items inc
     <string name="menuList">List View</string>
     <string name="menuTable">Table View</string>
     
+    <string name="prefTitleDarkTheme">Dark Theme</string>
+    <string name="prefSummaryDarkTheme">Use the dark theme</string>
     <string name="prefTitleTemp">Temperature Units</string>
     <string name="prefSummaryTemp">Units used to display temperature values</string>
     <string name="prefTitleColors">Element Colors</string>
