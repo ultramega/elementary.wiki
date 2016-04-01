@@ -19,6 +19,7 @@ Here's the English version of the resource files with all translatable items inc
     <string name="titleSort">Sort by:</string>
     
     <string name="buttonVideo">Watch Video</string>
+    <string name="buttonWiki">Wikipedia</string>
     <string name="buttonSort">Sort</string>
     
     <string name="menuOptions">Options</string>
