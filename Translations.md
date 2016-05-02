@@ -1,14 +1,44 @@
 # Translating Elementary
 
-Translating this app is simply a matter of creating some XML files and changing the values into your language. These files must be placed in a subdirectory of `res/` named `values-xx` where _xx_ is the language code.
+Translating this app is simply a matter of creating some XML files and changing the values into your language. These files must be placed in a subdirectory of `app/src/main/res/` named `values-xx` where _xx_ is the language code.
 
 Github users can fork the repository, add their translated files, and then create a pull request. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com. Be sure to include how you'd like to be credited in your pull request or email.
+
+## Store Description
+
+Here is the English version of the store description. Create a translated version and place it in `store/[lang]/store.txt`.
+
+```
+[title]
+Elementary (Periodic Table)
+
+[short-description]
+Open-source Periodic Table of the Elements and element reference app.
+
+[description]
+Elementary is a simple Periodic Table and element reference application.
+
+Features:
+- Zoomable Periodic Table of the Elements (long press to zoom, drag to pan)
+- Tap an element to view some basic details
+- Easy access to Wikipedia and a YouTube video on the element
+- Free with absolutely no ads!
+
+Videos provided by Periodic Table of Videos (http://www.periodicvideos.com/)
+
+Licensed under The MIT License
+Source available at: https://github.com/ultramega/elementary
+
+Twitter: https://twitter.com/ultramegasoft
+Facebook: https://www.facebook.com/ultramegasoft
+Google+: https://plus.google.com/+UltraMegaSoftware
+```
 
 ## Files
 
 Here's the English version of the resource files with all translatable items included.
 
-### res/values-en/strings.xml
+### app/src/main/res/values-en/strings.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
@@ -54,7 +84,7 @@ Here's the English version of the resource files with all translatable items inc
 </resources>
 ```
 
-### res/values-en/arrays.xml
+### app/src/main/res/values-en/arrays.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
@@ -92,7 +122,7 @@ Here's the English version of the resource files with all translatable items inc
 </resources>
 ```
 
-### res/values-en/elements.xml
+### app/src/main/res/values-en/elements.xml
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
