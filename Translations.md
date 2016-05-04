@@ -12,6 +12,12 @@ Here is the English version of the store description. Create a translated versio
 [title]
 Elementary (Periodic Table)
 
+[keywords]
+Science
+Chemistry
+Elements
+Periodic Table
+
 [short-description]
 Open-source Periodic Table of the Elements and element reference app.
 
