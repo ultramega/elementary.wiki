@@ -68,6 +68,10 @@ Here's the English version of the resource files with all translatable items inc
     <string name="prefSummaryTemp">Units used to display temperature values</string>
     <string name="prefTitleColors">Element Colors</string>
     <string name="prefSummaryColors">Property used to color the elements</string>
+    <string name="prefTitleSubtextValue">Block Value</string>
+    <string name="prefSummarySubtextValue">The value to display under the element symbol</string>
+    <string name="prefTitleShowControls">Periodic Table Controls</string>
+    <string name="prefSummaryShowControls">Show the controls for the Periodic Table in the Table View</string>
     
     <string name="labelNumber">Atomic Number:</string>
     <string name="labelSymbol">Symbol:</string>
