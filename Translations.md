@@ -48,48 +48,70 @@ Here's the English version of the resource files with all translatable items inc
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="titleElementDetails">Element Details - %s</string>
+    <string name="titleAbout">About Elementary</string>
+    <string name="titleElementDetails" formatted="true">Element details for %s</string>
     <string name="titlePeriodicTable">Periodic Table of the Elements</string>
-    <string name="titleElementList">List of Elements</string>
-    <string name="titlePreferences">Elementary Options</string>
-    <string name="titleSort">Sort by:</string>
-    
-    <string name="buttonVideo">Watch Video</string>
+    <string name="titleElementList">List of elements</string>
+    <string name="titleSettings">Elementary settings</string>
+    <string name="titleSort">Sort by</string>
+
+    <string name="buttonVideo">Watch video</string>
     <string name="buttonWiki">Wikipedia</string>
     <string name="buttonSort">Sort</string>
-    
-    <string name="menuOptions">Options</string>
-    <string name="menuList">List View</string>
-    <string name="menuTable">Table View</string>
-    
-    <string name="prefTitleDarkTheme">Dark Theme</string>
-    <string name="prefSummaryDarkTheme">Use the dark theme</string>
-    <string name="prefTitleTemp">Temperature Units</string>
+    <string name="buttonZoom">Zoom</string>
+
+    <string name="menuAbout">About</string>
+    <string name="menuSettings">Settings</string>
+    <string name="menuList">List view</string>
+    <string name="menuTable">Table view</string>
+
+    <string name="prefKeyDarkTheme" translatable="false">theme</string>
+    <string name="prefTitleDarkTheme">Dark theme</string>
+    <string name="prefKeyTemp" translatable="false">tempUnit</string>
+    <string name="prefTitleTemp">Temperature units</string>
     <string name="prefSummaryTemp">Units used to display temperature values</string>
-    <string name="prefTitleColors">Element Colors</string>
+    <string name="prefTitleColors">Element colors</string>
     <string name="prefSummaryColors">Property used to color the elements</string>
-    <string name="prefTitleSubtextValue">Block Value</string>
+    <string name="prefTitleSubtextValue">Block value</string>
     <string name="prefSummarySubtextValue">The value to display under the element symbol</string>
-    <string name="prefTitleShowControls">Periodic Table Controls</string>
-    <string name="prefSummaryShowControls">Show the controls for the Periodic Table in the Table View</string>
-    
-    <string name="labelNumber">Atomic Number:</string>
-    <string name="labelSymbol">Symbol:</string>
-    <string name="labelName">Name:</string>
-    <string name="labelWeight">Atomic Weight:</string>
-    <string name="labelCategory">Category:</string>
-    <string name="labelGPB">Group, Period, Block:</string>
-    <string name="labelConfiguration">Electron Configuration:</string>
-    <string name="labelElectrons">Electrons Per Shell:</string>
-    <string name="labelDensity">Density:</string>
-    <string name="labelMelt">Melting Point:</string>
-    <string name="labelBoil">Boiling Point:</string>
-    <string name="labelHeat">Heat:</string>
-    <string name="labelNegativity">Electronegativity:</string>
-    <string name="labelAbundance">Abundance:</string>
-    
-    <string name="hintFilter">Filter by Name or Symbol</string>
-    
+    <string name="prefTitleShowControls">Periodic Table controls</string>
+    <string name="prefSummaryShowControls">Show the controls for the Periodic Table in the table view</string>
+
+    <string name="labelNumber">Atomic number</string>
+    <string name="labelSymbol">Symbol</string>
+    <string name="labelName">Name</string>
+    <string name="labelWeight">Atomic weight</string>
+    <string name="labelCategory">Category</string>
+    <string name="labelGPB">Group, period, block</string>
+    <string name="labelConfiguration">Electron configuration</string>
+    <string name="labelElectrons">Electrons per shell</string>
+    <string name="labelDensity">Density</string>
+    <string name="labelMelt">Melting point</string>
+    <string name="labelBoil">Boiling point</string>
+    <string name="labelHeat">Specific heat</string>
+    <string name="labelNegativity">Electronegativity</string>
+    <string name="labelAbundance">Abundance</string>
+    <string name="labelIsotopes">Common isotopes</string>
+
+    <string name="labelSubtextValue">Display</string>
+    <string name="labelBlockColors">Color by</string>
+
+    <string name="hintFilter">Filter by name or symbol</string>
+
+    <string name="aboutVersion">Version</string>
+    <string name="aboutSupport">Support</string>
+    <string name="aboutWebsite">Website</string>
+    <string name="aboutLicense">License</string>
+    <string name="aboutSources">Sources</string>
+    <string name="aboutSendEmail">Contact support</string>
+    <string name="aboutCopyright" formatted="true">Copyright © %d UltraMega Software</string>
+
+    <string name="errorNoEmail">No email client found</string>
+
+    <string name="descGroup">group</string>
+    <string name="descPeriod">period</string>
+    <string name="descBlock">block</string>
+
     <string name="unknown">unknown</string>
 </resources>
 ```
@@ -99,7 +121,7 @@ Here's the English version of the resource files with all translatable items inc
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--
-        The names for the element categories
+        The colors and corresponding names for the element categories
     -->
     <string-array name="ptCategories">
         <item>Non-metal</item>
@@ -113,7 +135,7 @@ Here's the English version of the resource files with all translatable items inc
         <item>Lanthanide</item>
         <item>Actinide</item>
     </string-array>
-	
+
     <!--
         Options for the element colors preference
     -->
@@ -121,13 +143,26 @@ Here's the English version of the resource files with all translatable items inc
         <item>Category</item>
         <item>Block</item>
     </string-array>
-	
+
+    <!--
+        Options for the block subtext value
+    -->
+    <string-array name="subtextValueNames">
+        <item>Atomic weight</item>
+        <item>Density (g/cm³)</item>
+        <item>Melting point (K)</item>
+        <item>Boiling point (K)</item>
+        <item>Specific heat (J/g·K)</item>
+        <item>Electronegativity (Pauling)</item>
+        <item>Abundance (mg/kg)</item>
+    </string-array>
+
     <!--
         Options for the list sorting dialog
     -->
     <string-array name="sortFieldNames">
-        <item>Atomic Number</item>
-        <item>Element Name</item>
+        <item>Atomic number</item>
+        <item>Element name</item>
     </string-array>
 </resources>
 ```
