@@ -67,7 +67,6 @@ Here's the English version of the resource files with all translatable items inc
 
     <string name="prefKeyDarkTheme" translatable="false">theme</string>
     <string name="prefTitleDarkTheme">Dark theme</string>
-    <string name="prefKeyTemp" translatable="false">tempUnit</string>
     <string name="prefTitleTemp">Temperature units</string>
     <string name="prefSummaryTemp">Units used to display temperature values</string>
     <string name="prefTitleColors">Element colors</string>
