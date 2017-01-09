@@ -2,7 +2,7 @@
 
 Translating this app is simply a matter of creating some XML files and changing the values into your language. These files must be placed in a subdirectory of `app/src/main/res/` named `values-xx` where _xx_ is the language code.
 
-Github users can fork the repository, add their translated files, and then create a pull request. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com. Be sure to include how you'd like to be credited in your pull request or email.
+Github users can fork the repository, add their translated files, and then create a pull request. Alternatively, you may create an issue with your translated text. If you are not a Github user, you can simply email your translations to elementary@ultramegasoft.com. Be sure to include how you'd like to be credited in your pull request or email.
 
 ## Store Description
 
