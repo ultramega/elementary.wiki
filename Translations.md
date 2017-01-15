@@ -103,7 +103,6 @@ Here's the English version of the resource files with all translatable items inc
     <string name="aboutLicense">License</string>
     <string name="aboutSources">Sources</string>
     <string name="aboutSendEmail">Contact support</string>
-    <string name="aboutCopyright" formatted="true">Copyright © %d UltraMega Software</string>
 
     <string name="errorNoEmail">No email client found</string>
 
