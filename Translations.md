@@ -102,9 +102,6 @@ Here's the English version of the resource files with all translatable items inc
     <string name="aboutWebsite">Website</string>
     <string name="aboutLicense">License</string>
     <string name="aboutSources">Sources</string>
-    <string name="aboutSendEmail">Contact support</string>
-
-    <string name="errorNoEmail">No email client found</string>
 
     <string name="descGroup">group</string>
     <string name="descPeriod">period</string>
