@@ -1,27 +1,33 @@
 # Translating Elementary
 
-Translating this app is simply a matter of creating some XML files and changing the values into your language. These files must be placed in a subdirectory of `app/src/main/res/` named `values-xx` where _xx_ is the language code.
+Translating this app is simply a matter of copying some text files and translating the contents into your language. You must translate all files, including the app metadata and resource files, in order for a translation to be accepted.
 
-Github users can fork the repository, add their translated files, and then create a pull request. Alternatively, you may create an issue with your translated text. Be sure to include how you'd like to be credited in your pull request or email.
+You may fork the repository, add your translated files, and then create a pull request. Alternatively, you may create an issue with your translated text. Be sure to include how you'd like to be credited in your pull request or issue.
 
-## Store Description
+## App Metadata
 
-Here is the English version of the store description. Create a translated version and place it in `store/[lang]/store.txt`.
+Below is the English version of the app metadata. Create a directory called `app/src/main/play/xx/listing` where _xx_ is the language code. Create the following files with the contents translated
 
+### app/src/main/play/en-US/listing/title
 ```
-[title]
 Elementary: Periodic Table
+```
 
-[keywords]
+### app/src/main/play/en-US/listing/keywords
+```
 Science
 Chemistry
 Elements
 Periodic Table
+```
 
-[short-description]
+### app/src/main/play/en-US/listing/shortdescription
+```
 Open-source Periodic Table of the Elements and element reference app.
+```
 
-[description]
+### app/src/main/play/en-US/listing/fulldescription
+```
 Elementary is a simple Periodic Table and element reference application.
 
 Features:
@@ -36,9 +42,9 @@ Licensed under The MIT License
 Source available at: https://github.com/ultramega/elementary
 ```
 
-## Files
+## Resource Files
 
-Here's the English version of the resource files with all translatable items included.
+Here's the English version of the resource files with all translatable items included. Place your translated versions of these files in a directory called `app/src/main/res/values-xx` where _xx_ is the language code.
 
 ### app/src/main/res/values-en/strings.xml
 ```xml
