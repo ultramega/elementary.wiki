@@ -6,7 +6,7 @@ You may fork the repository, add your translated files, and then create a pull r
 
 ## App Metadata
 
-Below is the English version of the app metadata. Create a directory called `app/src/main/play/xx/listing` where _xx_ is the language code. Create the following files with the contents translated
+Below is the English version of the app metadata. Create a directory called `app/src/main/play/xx/listing` where _xx_ is the language code. Create the following files with the contents translated.
 
 ### app/src/main/play/en-US/listing/title
 ```
